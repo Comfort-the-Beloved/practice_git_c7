@@ -42,13 +42,8 @@ import { default as someVehicle, noOfCars} from "./vehcle.js"
 //     car:"Toyota"
 //   }
 
-// const {name, car}= myobj
-// console.log(name)
-
-
-
-
-
+const {name, car}= myobj
+console.log(name)
 
 // console.log(vat)
 // console.log(amount())
